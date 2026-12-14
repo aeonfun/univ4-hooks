@@ -65,17 +65,17 @@ forge test --fork-url <eth-mainnet-rpc> --match-path test/fork/ForkDeploy.t.sol 
 
 See `DEPLOYMENTS.md`.
 
-## The hook list (published to aeon.fun/hooks)
+## The hook list
 
-Beyond the aeon fleet, this repo is the registry behind
-[aeon.fun/hooks](https://www.aeon.fun/hooks): a structured, validated list of v4
-hooks - the fleet plus community submissions.
+Beyond the aeon fleet, this repo is the hook registry: a structured, validated
+list of v4 hooks - the fleet plus community submissions. Browse it in
+[HOOKS.md](HOOKS.md).
 
 - One file per hook at `hooks/<slug>.json`, checked against `schema.json`.
 - A v4 hook encodes its permission flags in the low 14 bits of its address, so
   `flags`, `flagBits`, and the callback list are all **derived from the address** -
   a submitter only supplies a chain and an address.
-- `hooklist.json` is the aggregated, machine-readable registry the website reads;
+- `hooklist.json` is the aggregated, machine-readable registry;
   `HOOKS.md` is the human catalog. Both are generated - do not hand-edit them.
 
 To submit a hook, open a

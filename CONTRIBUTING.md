@@ -1,6 +1,6 @@
 # Contributing a hook
 
-This repo is the registry behind [aeon.fun/hooks](https://www.aeon.fun/hooks).
+This repo is the Uniswap v4 hook registry, browsable in [HOOKS.md](HOOKS.md).
 Adding a hook means adding one small JSON file; most of it is filled in for you.
 
 ## The short version

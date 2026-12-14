@@ -13,7 +13,7 @@ body:
     id: hook
     attributes:
       label: Hook name or slug
-      description: The hook as listed on aeon.fun/hooks (or its hooks/<slug>.json).
+      description: The hook as listed in HOOKS.md (or its hooks/<slug>.json).
     validations:
       required: true
   - type: textarea
