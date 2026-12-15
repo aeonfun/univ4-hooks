@@ -1,12 +1,12 @@
 name: Submit a hook
-description: List a deployed Uniswap v4 hook on aeon.fun/hooks
+description: List a deployed Uniswap v4 hook in the univ4-hooks registry
 title: "hook: "
 labels: ["hook-submission"]
 body:
   - type: markdown
     attributes:
       value: |
-        ## List your hook on [aeon.fun/hooks](https://www.aeon.fun/hooks)
+        ## List your hook in the registry ([HOOKS.md](https://github.com/aeonfun/univ4-hooks/blob/main/HOOKS.md))
 
         Give us a **chain** and a deployed **hook address** and that is all we need.
         A Uniswap v4 hook encodes its permission flags in the low 14 bits of its own
@@ -94,7 +94,7 @@ body:
     id: audit_url
     attributes:
       label: Audit URL
-      description: Link to an existing security audit. No audit yet? Leave this blank - once listed, you can request an audit from aeon on the hook's page at aeon.fun/hooks.
+      description: Link to an existing security audit. No audit yet? Leave this blank - once listed, you can request an audit from aeon with the Request an audit issue form.
       placeholder: "https://..."
   - type: input
     id: deployer
@@ -108,5 +108,5 @@ body:
         ---
         **What happens next:** opening this issue kicks off a bot that decodes the
         flags, scaffolds the listing, and opens a pull request with a preview. Track
-        it in the comments here - once a maintainer merges, your hook is live on
-        [aeon.fun/hooks](https://www.aeon.fun/hooks).
+        it in the comments here - once a maintainer merges, your hook is listed in
+        [HOOKS.md](https://github.com/aeonfun/univ4-hooks/blob/main/HOOKS.md).

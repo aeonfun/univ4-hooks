@@ -38,7 +38,7 @@
     "category": {
       "type": "string",
       "enum": ["Fees", "Rewards", "Access", "Games", "Orders", "Launch"],
-      "description": "Marketplace category on aeon.fun/hooks."
+      "description": "Registry category (HOOKS.md, hooklist.json)."
     },
     "klass": {
       "type": "string",

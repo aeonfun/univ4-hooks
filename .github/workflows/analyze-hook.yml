@@ -121,7 +121,7 @@ jobs:
         run: |
           set -euo pipefail
           {
-            echo "Decoded the flags and opened $PR_URL for review. A maintainer fills in the prose, then it lists on [aeon.fun/hooks](https://www.aeon.fun/hooks)."
+            echo "Decoded the flags and opened $PR_URL for review. A maintainer fills in the prose, then it lists in [HOOKS.md](https://github.com/aeonfun/univ4-hooks/blob/main/HOOKS.md)."
             echo
             cat submission_summary.md
           } > issue_comment.md

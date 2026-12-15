@@ -16,8 +16,8 @@ HOOKS_DIR = os.path.join(REPO_ROOT, "hooks")
 CHAINS_PATH = os.path.join(REPO_ROOT, "chains.json")
 SCHEMA_PATH = os.path.join(REPO_ROOT, "schema.json")
 
-# The 14 v4 permission bits, high to low, with the labels the aeon.fun/hooks page
-# renders. Order matters: callbacks() emits in this order. Labels use the site's
+# The 14 v4 permission bits, high to low, with the labels the registry
+# uses. Order matters: callbacks() emits in this order. Labels use the site's
 # short "ReturnDelta" spelling (not v4-core's "ReturnsDelta") so hooklist.json is
 # a drop-in for the website.
 FLAG_BITS = [

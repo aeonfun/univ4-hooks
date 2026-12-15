@@ -2,7 +2,7 @@
 """Build hooklist.json (the machine-readable registry) and HOOKS.md (the human
 catalog) from every hooks/*.json.
 
-hooklist.json is what aeon.fun/hooks consumes: one array of hook entries, aeon
+hooklist.json is the machine-readable registry: one array of hook entries, aeon
 fleet first (in ship date order) then community, each enriched with the derived
 `flagBits` and `callbacks` so the site does not recompute them. The AeonFee that
 every aeon hook inherits is emitted once at the top.
